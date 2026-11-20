@@ -1,0 +1,5 @@
+[
+  {"judul": "<b>Tebal</b>"},
+  {"judul": "<img src=x onerror=alert('XSS')>"},
+  {"judul": "<script>alert(1)</script>"}
+]
